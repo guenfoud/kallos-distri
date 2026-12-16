@@ -1,0 +1,3 @@
+# Copy to staging-api-url.properties (git-ignored) to build the "staging" flavor. HTTPS only;
+# scheme://host[:port] with no path. SGDL_STAGING_API_URL is used when this file is absent.
+apiUrl=https://kallos-distri-api.onrender.com

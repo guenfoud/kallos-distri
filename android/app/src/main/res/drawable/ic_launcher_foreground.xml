@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: a "K" inside the 66dp safe zone of the 108dp canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,32h9v44h-9z M45,51L63,32h11L54,55z M53,50L74,76h-11L46,58z" />
+    <path
+        android:fillColor="#FFF4C2D7"
+        android:pathData="M70,62a5,5 0,1 1,0.01 0z" />
+</vector>

@@ -1,0 +1,48 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Secrets and environment files: never commit (examples are kept)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+keystore.properties
+# Local notes such as dev-accounts.local.md (demo passwords)
+*.local.md
+
+# Local databases and uploaded files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+server/uploads-data/
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+android/api.properties
+android/lan-api-url.properties
+android/staging-api-url.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+
+# Editors and OS
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db

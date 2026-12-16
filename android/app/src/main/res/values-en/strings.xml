@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- common -->
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="choose">Choose</string>
+    <string name="clear">Clear</string>
+    <string name="discard">Discard</string>
+    <string name="edit">Edit</string>
+    <string name="open">Open</string>
+    <string name="reason">Reason</string>
+    <string name="refresh">Refresh</string>
+    <string name="remove">Remove</string>
+    <string name="retry">Retry</string>
+    <string name="save">Save</string>
+    <string name="search">Search</string>
+    <string name="filter_all">All</string>
+    <string name="view_list">List</string>
+    <string name="view_map">Map</string>
+    <string name="badge_not_synced">Not synced yet</string>
+    <string name="badge_waiting_sync">Waiting to sync</string>
+    <string name="offline_copy">Offline copy from %1$s.</string>
+    <string name="offline_saved_hint">Saved on this phone first, then sent to the server as soon as there is a connection.</string>
+    <string name="unsaved_title">Discard changes?</string>
+    <string name="unsaved_text">Your changes are not saved. Leave without saving?</string>
+
+    <!-- navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_visits">Visits</string>
+    <string name="nav_products">Products</string>
+    <string name="nav_debts">Debts</string>
+    <string name="nav_inventory">Stock</string>
+    <string name="nav_more">More</string>
+    <string name="settings">Settings</string>
+
+    <!-- roles -->
+    <string name="role_ceo">CEO</string>
+    <string name="role_superviser">Supervisor</string>
+    <string name="role_stocker">Stocker</string>
+    <string name="role_employee">Employee</string>
+
+    <!-- sign-in, password, legal -->
+    <string name="login_subtitle">Distribution management</string>
+    <string name="login_identifier">Username or phone</string>
+    <string name="login_password">Password</string>
+    <string name="login_submit">Sign in</string>
+    <string name="login_signing_in">Signing in…</string>
+    <string name="server_label">Server: %1$s</string>
+    <string name="session_expired_notice">Your session ended (signed out elsewhere or password changed). Sign in again.</string>
+    <string name="logout">Sign out</string>
+    <string name="logout_confirm">Sign out of Kallos Distri on this phone?</string>
+    <string name="password_show">Show</string>
+    <string name="password_hide">Hide</string>
+    <string name="password_change">Change password</string>
+    <string name="password_current">Current password</string>
+    <string name="password_new">New password</string>
+    <string name="password_confirm">Confirm the new password</string>
+    <string name="password_policy">8 to 128 characters, at least one letter and one digit, different from your username.</string>
+    <string name="password_mismatch">The two passwords do not match.</string>
+    <string name="password_must_change_title">Choose a new password</string>
+    <string name="password_must_change_text">You signed in with a temporary password. Choose your own password to continue.</string>
+    <string name="password_changed">Password changed. Your other devices were signed out.</string>
+    <string name="password_signs_out_others">Changing your password signs you out on your other devices.</string>
+    <string name="legal_title">Legal</string>
+    <string name="legal_gate_title">Terms of use and privacy</string>
+    <string name="legal_gate_text">Please read and accept these documents to use Kallos Distri.</string>
+    <string name="legal_accept_terms">I have read and accept the terms of use (version %1$s)</string>
+    <string name="legal_accept_privacy">I have read and accept the privacy policy (version %1$s)</string>
+    <string name="legal_accept">Accept and continue</string>
+    <string name="legal_terms">Terms of use</string>
+    <string name="legal_privacy">Privacy policy</string>
+    <string name="legal_version">Version %1$s</string>
+
+    <!-- dashboard -->
+    <string name="dashboard_hello">Hello %1$s (%2$s)</string>
+    <string name="dashboard_current_visit">Current visit</string>
+    <string name="dashboard_no_open_visit">No visit in progress.</string>
+    <string name="dashboard_open_visit_at">Visit at %1$s since %2$s</string>
+    <string name="dashboard_active_markets">Active markets</string>
+    <string name="dashboard_orders_submitted">Submitted orders</string>
+    <string name="dashboard_orders_approved">Approved orders</string>
+    <string name="dashboard_orders_prepared">Prepared orders</string>
+    <string name="dashboard_orders_rejected">Rejected orders</string>
+    <string name="dashboard_low_stock">Products low in stock</string>
+
+    <!-- markets -->
+    <string name="market">Market</string>
+    <string name="market_new">New market</string>
+    <string name="market_name">Name</string>
+    <string name="market_owner">Owner</string>
+    <string name="market_phone">Phone</string>
+    <string name="market_address">Address</string>
+    <string name="market_place">Place</string>
+    <string name="market_wilaya">Wilaya</string>
+    <string name="market_municipality">Municipality</string>
+    <string name="market_archived">Archived</string>
+    <string name="market_call">Call</string>
+    <string name="market_directions">Directions</string>
+    <string name="market_location">Location</string>
+    <string name="market_location_hint">Tap the map to place the market, or use your current position.</string>
+    <string name="market_assign_to_me">Make me the responsible employee</string>
+    <string name="market_notes">Notes</string>
+    <string name="market_recent_orders">Recent orders</string>
+    <string name="market_recent_visits">Recent visits</string>
+    <string name="markets_empty">No markets.</string>
+    <string name="markets_mine">Mine</string>
+    <string name="use_my_location">Use my location</string>
+    <string name="locating">Locating…</string>
+    <string name="location_unavailable">Your position is not available. Turn on location and try again, or tap the map.</string>
+    <string name="duplicate_title">Similar markets already exist</string>
+    <string name="duplicate_text">These markets look like the one you are creating (same name, same phone, or very close). Open one of them, or create the new market anyway.</string>
+    <string name="create_anyway">It is another market — create anyway</string>
+    <string name="note_add">New note</string>
+    <string name="notes_empty">No notes yet.</string>
+
+    <!-- visits -->
+    <string name="visit_checkin">Check in</string>
+    <string name="visit_checkout">Check out</string>
+    <string name="visit_cancel">Cancel the visit</string>
+    <string name="visit_cancel_text">Give the reason for cancelling this visit.</string>
+    <string name="visit_how_to_checkin">Open a market and tap Check in when you arrive.</string>
+    <string name="visit_open_elsewhere">You have a visit in progress at %1$s.</string>
+    <string name="visit_started_at">Since %1$s</string>
+    <string name="visit_result">Result</string>
+    <string name="visit_notes">Notes</string>
+    <string name="visits_recent">Recent visits</string>
+    <string name="visits_empty">No visits yet.</string>
+    <string name="visit_status_open">In progress</string>
+    <string name="visit_status_completed">Completed</string>
+    <string name="visit_status_cancelled">Cancelled</string>
+    <string name="visit_status_auto_closed">Closed automatically</string>
+    <string name="visit_result_order_placed">Order placed</string>
+    <string name="visit_result_no_order">No order</string>
+    <string name="visit_result_market_closed">Market closed</string>
+    <string name="visit_result_owner_absent">Owner absent</string>
+    <string name="visit_result_owner_refused">Owner refused</string>
+    <string name="visit_result_other">Other</string>
+
+    <!-- products & stock -->
+    <string name="products_empty">No products.</string>
+    <string name="stock_qty">In stock: %1$d</string>
+    <string name="stock_low">Low stock: %1$d</string>
+    <string name="inventory_low">Low</string>
+    <string name="inventory_low_only">Low stock only</string>
+    <string name="inventory_nearest_expiry">Nearest expiry: %1$s</string>
+    <string name="inventory_threshold">Threshold: %1$d</string>
+
+    <!-- orders -->
+    <string name="order">Order</string>
+    <string name="order_new">New order</string>
+    <string name="order_edit">Edit the order</string>
+    <string name="order_submit">Submit the order</string>
+    <string name="order_resubmit">Submit again</string>
+    <string name="order_cancel">Cancel the order</string>
+    <string name="order_cancel_text">The order will be cancelled. This cannot be undone.</string>
+    <string name="order_cancel_reason">Cancellation reason</string>
+    <string name="order_reorder">Order again</string>
+    <string name="order_lines">Items</string>
+    <string name="order_no_lines">No products yet.</string>
+    <string name="order_add_product">Add a product</string>
+    <string name="order_not_numbered">Not numbered yet (waiting to sync)</string>
+    <string name="order_employee">Employee</string>
+    <string name="order_created">Created</string>
+    <string name="order_invoice">Invoice</string>
+    <string name="order_delivered_at">Delivered on</string>
+    <string name="order_notes">Notes</string>
+    <string name="order_payment_method">Payment method</string>
+    <string name="order_payment_cod">Cash on delivery</string>
+    <string name="order_payment_credit">Credit</string>
+    <string name="order_payment_partial">Partial payment</string>
+    <string name="order_rejection_note">Rejected: %1$s</string>
+    <string name="order_has_sync_problem">The server refused the last change: %1$s</string>
+    <string name="order_prices_estimate">Prices are estimates until the server confirms the order.</string>
+    <string name="order_prices_note">Preview: the server calculates the final totals when it records the order.</string>
+    <string name="orders_empty">No orders.</string>
+    <string name="orders_process_on_web">Approving, preparing and delivering orders is done in the web dashboard.</string>
+    <string name="choose_market">Choose a market</string>
+    <string name="qty">Qty</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="discount_type">Discount type</string>
+    <string name="discount_none">No discount</string>
+    <string name="discount_fixed">Fixed amount</string>
+    <string name="discount_percent">Percentage</string>
+    <string name="discount_amount_da">Discount (DA)</string>
+    <string name="discount_percent_value" formatted="false">Discount (%)</string>
+    <string name="total">Total</string>
+    <string name="status_submitted">Submitted</string>
+    <string name="status_approved">Approved</string>
+    <string name="status_prepared">Prepared</string>
+    <string name="status_delivered">Delivered</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- payments & debts -->
+    <string name="payments">Payments</string>
+    <string name="payments_none">No payments yet.</string>
+    <string name="payment_record">Record a payment</string>
+    <string name="payment_method">Method</string>
+    <string name="payment_method_cash">Cash</string>
+    <string name="payment_method_credit_terms">Credit terms</string>
+    <string name="payment_method_partial">Partial</string>
+    <string name="payment_note">Note</string>
+    <string name="payment_full_balance">Whole balance</string>
+    <string name="payment_confirm_title">Record this payment?</string>
+    <string name="payment_confirm_text">Record a payment of %1$s for %2$s? It is sent to the server as soon as there is a connection.</string>
+    <string name="amount_da">Amount (DA)</string>
+    <string name="paid">Paid</string>
+    <string name="balance">Balance</string>
+    <string name="debts_total">Total due</string>
+    <string name="debts_empty">No outstanding debts.</string>
+
+    <!-- sync -->
+    <string name="sync_title">Sync</string>
+    <string name="sync_now">Sync now</string>
+    <string name="sync_running">Syncing…</string>
+    <string name="sync_pending_count">Pending operations: %1$d</string>
+    <string name="sync_errors">Sync errors</string>
+    <string name="sync_errors_count">Sync errors: %1$d</string>
+    <string name="sync_no_errors">No errors.</string>
+    <string name="sync_never">Not synced yet</string>
+    <string name="sync_last">Last sync: %1$s</string>
+    <string name="sync_offline">No connection. Operations will be sent automatically later.</string>
+    <string name="sync_explanation">Your work is saved on this phone first and sent automatically when there is a connection. Nothing the server refused is deleted without your decision.</string>
+    <string name="sync_pending_list">Waiting to be sent</string>
+    <string name="sync_will_retry">Will be sent again: %1$s</string>
+    <string name="sync_status_failed">Refused</string>
+    <string name="sync_status_conflict">Conflict</string>
+    <string name="sync_conflict_explanation">Someone changed this record on the server before your change arrived, so your change was not applied. The record now shows the server version: open it and make the change again if it is still needed.</string>
+    <string name="sync_dismiss">Dismiss</string>
+    <string name="sync_dismiss_title">Dismiss this operation?</string>
+    <string name="sync_dismiss_text">The operation will be removed from the queue. It was not recorded on the server. It stays in the history on this phone.</string>
+    <string name="sync_dismiss_financial">This is a financial operation (order or payment). It was NOT recorded on the server. Dismissing removes it from the queue; it stays in the history on this phone. Make sure it is recorded another way if it is still needed.</string>
+    <string name="sync_dismissed">Dismissed</string>
+    <string name="sync_show_log">Show history (%1$d)</string>
+    <string name="sync_hide_log">Hide history (%1$d)</string>
+    <string name="op_market_create">New market</string>
+    <string name="op_market_update">Market change</string>
+    <string name="op_note_create">New note</string>
+    <string name="op_visit_checkin">Check-in</string>
+    <string name="op_visit_checkout">Check-out</string>
+    <string name="op_visit_cancel">Visit cancelled</string>
+    <string name="op_order_create">New order</string>
+    <string name="op_order_update">Order change</string>
+    <string name="op_order_submit">Order submitted again</string>
+    <string name="op_order_cancel">Order cancelled</string>
+    <string name="op_payment_create">Payment</string>
+
+    <!-- location sharing -->
+    <string name="location_title">Live location</string>
+    <string name="location_on">Sharing your location</string>
+    <string name="location_off">Not sharing</string>
+    <string name="location_explanation">When on, your managers (CEO and supervisor) see your current position, updated about every 30 seconds. It never starts by itself. Turning it off or signing out deletes your position from the server.</string>
+    <string name="location_last_sent">Last sent at %1$s</string>
+    <string name="location_channel">Location sharing</string>
+    <string name="location_channel_description">Shown while you share your location with your managers.</string>
+    <string name="location_notification_title">Sharing your location</string>
+    <string name="location_notification_text">Your managers can see your position. Tap Stop to end sharing.</string>
+    <string name="location_stop">Stop</string>
+
+    <!-- settings -->
+    <string name="settings_account">Account</string>
+    <string name="settings_name">Name</string>
+    <string name="settings_username">Username</string>
+    <string name="settings_role">Role</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_not_saved">Changed on this phone only: the server could not be reached to save it to your account.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_server">Server</string>
+
+    <!-- errors -->
+    <string name="err_generic">Something went wrong. Please try again.</string>
+    <string name="err_network">Cannot reach the server. Check the connection and try again.</string>
+    <string name="err_invalid_credentials">Wrong username, phone or password.</string>
+    <string name="err_rate_limited">Too many attempts. Wait a moment, then try again.</string>
+    <string name="err_session_expired">Your session has ended. Sign in again.</string>
+    <string name="err_version_conflict">Someone else changed this order. Refresh to load the latest version, check it, then make your changes again.</string>
+    <string name="err_duplicate_warning">Similar markets already exist.</string>
+    <string name="err_overpayment">The amount is more than the remaining balance.</string>
+    <string name="err_order_not_editable">This order can no longer be edited.</string>
+    <string name="err_order_not_payable">Payments can be recorded only once the order is approved.</string>
+    <string name="err_invalid_transition">This action is not possible in the order\'s current status.</string>
+    <string name="err_visit_already_open">You already have a visit in progress. Check out first.</string>
+    <string name="err_visit_not_open">This visit is no longer in progress.</string>
+    <string name="err_not_found">Not found. It may have been removed, or you may not have access to it.</string>
+    <string name="err_forbidden">You are not allowed to do this.</string>
+    <string name="err_weak_password">The password must have 8 to 128 characters, at least one letter and one digit, and differ from the username.</string>
+    <string name="err_password_reused">Choose a password different from the current one.</string>
+    <string name="err_invalid_current_password">The current password is wrong.</string>
+    <string name="err_product_inactive">A product of the order is no longer sold.</string>
+    <string name="err_market_archived">This market is archived.</string>
+    <string name="err_internal">Something went wrong on the server. Please try again.</string>
+    <string name="err_location_session_mismatch">Location sharing was restarted on another device.</string>
+    <string name="err_location_throttled">Location updates are too frequent.</string>
+    <string name="err_location_permission">Location permission was not granted.</string>
+    <string name="err_discount_exceeds_subtotal">The discount cannot be more than the subtotal.</string>
+    <string name="err_invalid_discount">The discount is not valid.</string>
+    <string name="err_amount_too_large">The amount is too large.</string>
+    <string name="err_invalid_amount">Enter an amount greater than zero, for example 1250.50.</string>
+    <string name="err_validation">Some information is missing or not valid.</string>
+    <string name="err_depends_on_failed">Not sent: it depends on an operation that was refused.</string>
+    <string name="err_device_has_unsynced">Another account still has operations on this phone that were not sent. Sign in with that account and sync first.</string>
+    <string name="err_legal_outdated">The documents were updated. Read the new versions and accept them again.</string>
+    <string name="err_insufficient_stock">Not enough stock.</string>
+    <string name="err_name_too_short">At least 2 characters.</string>
+</resources>

@@ -1,0 +1,15 @@
+# Line endings are stored as LF in the repository (Render and Cloudflare build on Linux);
+# scripts keep the endings their platform needs.
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.jar binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.ttf binary

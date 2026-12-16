@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- عام -->
+    <string name="back">رجوع</string>
+    <string name="cancel">إلغاء</string>
+    <string name="choose">اختيار</string>
+    <string name="clear">مسح</string>
+    <string name="discard">تجاهل</string>
+    <string name="edit">تعديل</string>
+    <string name="open">فتح</string>
+    <string name="reason">السبب</string>
+    <string name="refresh">تحديث</string>
+    <string name="remove">إزالة</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="save">حفظ</string>
+    <string name="search">بحث</string>
+    <string name="filter_all">الكل</string>
+    <string name="view_list">قائمة</string>
+    <string name="view_map">خريطة</string>
+    <string name="badge_not_synced">لم تُزامَن بعد</string>
+    <string name="badge_waiting_sync">في انتظار الإرسال</string>
+    <string name="offline_copy">نسخة دون اتصال بتاريخ %1$s.</string>
+    <string name="offline_saved_hint">يُحفظ أولًا على هذا الهاتف، ثم يُرسل إلى الخادم فور توفر الاتصال.</string>
+    <string name="unsaved_title">تجاهل التعديلات؟</string>
+    <string name="unsaved_text">لم تُحفظ تعديلاتك. هل تريد الخروج دون حفظ؟</string>
+
+    <!-- التنقل -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_markets">المحلات</string>
+    <string name="nav_orders">الطلبيات</string>
+    <string name="nav_visits">الزيارات</string>
+    <string name="nav_products">المنتجات</string>
+    <string name="nav_debts">الديون</string>
+    <string name="nav_inventory">المخزون</string>
+    <string name="nav_more">المزيد</string>
+    <string name="settings">الإعدادات</string>
+
+    <!-- الأدوار -->
+    <string name="role_ceo">المدير العام</string>
+    <string name="role_superviser">المشرف</string>
+    <string name="role_stocker">أمين المخزن</string>
+    <string name="role_employee">موظف</string>
+
+    <!-- الدخول وكلمة المرور والمعلومات القانونية -->
+    <string name="login_subtitle">تسيير التوزيع</string>
+    <string name="login_identifier">اسم المستخدم أو رقم الهاتف</string>
+    <string name="login_password">كلمة المرور</string>
+    <string name="login_submit">دخول</string>
+    <string name="login_signing_in">جارٍ تسجيل الدخول…</string>
+    <string name="server_label">الخادم: %1$s</string>
+    <string name="session_expired_notice">انتهت جلستك (تسجيل خروج من مكان آخر أو تغيير كلمة المرور). سجّل الدخول من جديد.</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="logout_confirm">تسجيل الخروج من Kallos Distri على هذا الهاتف؟</string>
+    <string name="password_show">إظهار</string>
+    <string name="password_hide">إخفاء</string>
+    <string name="password_change">تغيير كلمة المرور</string>
+    <string name="password_current">كلمة المرور الحالية</string>
+    <string name="password_new">كلمة المرور الجديدة</string>
+    <string name="password_confirm">تأكيد كلمة المرور الجديدة</string>
+    <string name="password_policy">من 8 إلى 128 حرفًا، تحتوي على حرف واحد ورقم واحد على الأقل، وتختلف عن اسم المستخدم.</string>
+    <string name="password_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="password_must_change_title">اختر كلمة مرور جديدة</string>
+    <string name="password_must_change_text">سجّلت الدخول بكلمة مرور مؤقتة. اختر كلمة مرور خاصة بك للمتابعة.</string>
+    <string name="password_changed">تم تغيير كلمة المرور، وتم تسجيل خروجك من أجهزتك الأخرى.</string>
+    <string name="password_signs_out_others">تغيير كلمة المرور يسجّل خروجك من أجهزتك الأخرى.</string>
+    <string name="legal_title">المعلومات القانونية</string>
+    <string name="legal_gate_title">شروط الاستخدام والخصوصية</string>
+    <string name="legal_gate_text">يرجى قراءة هذه الوثائق والموافقة عليها لاستخدام Kallos Distri.</string>
+    <string name="legal_accept_terms">قرأت شروط الاستخدام وأوافق عليها (الإصدار %1$s)</string>
+    <string name="legal_accept_privacy">قرأت سياسة الخصوصية وأوافق عليها (الإصدار %1$s)</string>
+    <string name="legal_accept">موافقة ومتابعة</string>
+    <string name="legal_terms">شروط الاستخدام</string>
+    <string name="legal_privacy">سياسة الخصوصية</string>
+    <string name="legal_version">الإصدار %1$s</string>
+
+    <!-- لوحة التحكم -->
+    <string name="dashboard_hello">مرحبًا %1$s (%2$s)</string>
+    <string name="dashboard_current_visit">الزيارة الحالية</string>
+    <string name="dashboard_no_open_visit">لا توجد زيارة جارية.</string>
+    <string name="dashboard_open_visit_at">زيارة إلى %1$s منذ %2$s</string>
+    <string name="dashboard_active_markets">المحلات النشطة</string>
+    <string name="dashboard_orders_submitted">الطلبيات المرسلة</string>
+    <string name="dashboard_orders_approved">الطلبيات الموافق عليها</string>
+    <string name="dashboard_orders_prepared">الطلبيات المجهّزة</string>
+    <string name="dashboard_orders_rejected">الطلبيات المرفوضة</string>
+    <string name="dashboard_low_stock">منتجات بمخزون منخفض</string>
+
+    <!-- المحلات -->
+    <string name="market">المحل</string>
+    <string name="market_new">محل جديد</string>
+    <string name="market_name">الاسم</string>
+    <string name="market_owner">المالك</string>
+    <string name="market_phone">الهاتف</string>
+    <string name="market_address">العنوان</string>
+    <string name="market_place">المكان</string>
+    <string name="market_wilaya">الولاية</string>
+    <string name="market_municipality">البلدية</string>
+    <string name="market_archived">مؤرشف</string>
+    <string name="market_call">اتصال</string>
+    <string name="market_directions">الاتجاهات</string>
+    <string name="market_location">الموقع</string>
+    <string name="market_location_hint">المس الخريطة لتحديد مكان المحل، أو استخدم موقعك الحالي.</string>
+    <string name="market_assign_to_me">اجعلني الموظف المسؤول</string>
+    <string name="market_notes">الملاحظات</string>
+    <string name="market_recent_orders">آخر الطلبيات</string>
+    <string name="market_recent_visits">آخر الزيارات</string>
+    <string name="markets_empty">لا توجد محلات.</string>
+    <string name="markets_mine">محلاتي</string>
+    <string name="use_my_location">استخدام موقعي</string>
+    <string name="locating">جارٍ تحديد الموقع…</string>
+    <string name="location_unavailable">موقعك غير متاح. فعّل تحديد الموقع وأعد المحاولة، أو المس الخريطة.</string>
+    <string name="duplicate_title">توجد محلات مشابهة</string>
+    <string name="duplicate_text">تشبه هذه المحلات المحل الذي تنشئه (الاسم نفسه أو الهاتف نفسه أو قريب جدًا). افتح أحدها، أو أنشئ المحل الجديد على أي حال.</string>
+    <string name="create_anyway">إنه محل مختلف — أنشئه على أي حال</string>
+    <string name="note_add">ملاحظة جديدة</string>
+    <string name="notes_empty">لا توجد ملاحظات بعد.</string>
+
+    <!-- الزيارات -->
+    <string name="visit_checkin">تسجيل الوصول</string>
+    <string name="visit_checkout">تسجيل المغادرة</string>
+    <string name="visit_cancel">إلغاء الزيارة</string>
+    <string name="visit_cancel_text">اذكر سبب إلغاء هذه الزيارة.</string>
+    <string name="visit_how_to_checkin">افتح محلًا والمس «تسجيل الوصول» عند وصولك.</string>
+    <string name="visit_open_elsewhere">لديك زيارة جارية في %1$s.</string>
+    <string name="visit_started_at">منذ %1$s</string>
+    <string name="visit_result">النتيجة</string>
+    <string name="visit_notes">ملاحظات</string>
+    <string name="visits_recent">آخر الزيارات</string>
+    <string name="visits_empty">لا توجد زيارات بعد.</string>
+    <string name="visit_status_open">جارية</string>
+    <string name="visit_status_completed">مكتملة</string>
+    <string name="visit_status_cancelled">ملغاة</string>
+    <string name="visit_status_auto_closed">أُغلقت تلقائيًا</string>
+    <string name="visit_result_order_placed">تم تسجيل طلبية</string>
+    <string name="visit_result_no_order">بدون طلبية</string>
+    <string name="visit_result_market_closed">المحل مغلق</string>
+    <string name="visit_result_owner_absent">المالك غائب</string>
+    <string name="visit_result_owner_refused">رفض المالك</string>
+    <string name="visit_result_other">أخرى</string>
+
+    <!-- المنتجات والمخزون -->
+    <string name="products_empty">لا توجد منتجات.</string>
+    <string name="stock_qty">المتوفر: %1$d</string>
+    <string name="stock_low">مخزون منخفض: %1$d</string>
+    <string name="inventory_low">منخفض</string>
+    <string name="inventory_low_only">المخزون المنخفض فقط</string>
+    <string name="inventory_nearest_expiry">أقرب انتهاء صلاحية: %1$s</string>
+    <string name="inventory_threshold">الحد: %1$d</string>
+
+    <!-- الطلبيات -->
+    <string name="order">الطلبية</string>
+    <string name="order_new">طلبية جديدة</string>
+    <string name="order_edit">تعديل الطلبية</string>
+    <string name="order_submit">إرسال الطلبية</string>
+    <string name="order_resubmit">إعادة الإرسال</string>
+    <string name="order_cancel">إلغاء الطلبية</string>
+    <string name="order_cancel_text">ستُلغى الطلبية. لا يمكن التراجع عن ذلك.</string>
+    <string name="order_cancel_reason">سبب الإلغاء</string>
+    <string name="order_reorder">إعادة الطلب</string>
+    <string name="order_lines">المواد</string>
+    <string name="order_no_lines">لا توجد منتجات بعد.</string>
+    <string name="order_add_product">إضافة منتج</string>
+    <string name="order_not_numbered">بدون رقم بعد (في انتظار الإرسال)</string>
+    <string name="order_employee">الموظف</string>
+    <string name="order_created">تاريخ الإنشاء</string>
+    <string name="order_invoice">الفاتورة</string>
+    <string name="order_delivered_at">تاريخ التسليم</string>
+    <string name="order_notes">ملاحظات</string>
+    <string name="order_payment_method">طريقة الدفع</string>
+    <string name="order_payment_cod">الدفع عند التسليم</string>
+    <string name="order_payment_credit">بالدَّين</string>
+    <string name="order_payment_partial">دفع جزئي</string>
+    <string name="order_rejection_note">مرفوضة: %1$s</string>
+    <string name="order_has_sync_problem">رفض الخادم آخر تعديل: %1$s</string>
+    <string name="order_prices_estimate">الأسعار تقديرية إلى أن يؤكد الخادم الطلبية.</string>
+    <string name="order_prices_note">معاينة: يحسب الخادم المجاميع النهائية عند تسجيل الطلبية.</string>
+    <string name="orders_empty">لا توجد طلبيات.</string>
+    <string name="orders_process_on_web">الموافقة على الطلبيات وتجهيزها وتسليمها تتم من لوحة التحكم على الويب.</string>
+    <string name="choose_market">اختر محلًا</string>
+    <string name="qty">الكمية</string>
+    <string name="subtotal">المجموع الفرعي</string>
+    <string name="discount">التخفيض</string>
+    <string name="discount_type">نوع التخفيض</string>
+    <string name="discount_none">بدون تخفيض</string>
+    <string name="discount_fixed">مبلغ ثابت</string>
+    <string name="discount_percent">نسبة مئوية</string>
+    <string name="discount_amount_da">التخفيض (دج)</string>
+    <string name="discount_percent_value">التخفيض (٪)</string>
+    <string name="total">المجموع</string>
+    <string name="status_submitted">مرسلة</string>
+    <string name="status_approved">موافق عليها</string>
+    <string name="status_prepared">مجهّزة</string>
+    <string name="status_delivered">مسلّمة</string>
+    <string name="status_rejected">مرفوضة</string>
+    <string name="status_cancelled">ملغاة</string>
+
+    <!-- المدفوعات والديون -->
+    <string name="payments">المدفوعات</string>
+    <string name="payments_none">لا توجد مدفوعات بعد.</string>
+    <string name="payment_record">تسجيل دفعة</string>
+    <string name="payment_method">الطريقة</string>
+    <string name="payment_method_cash">نقدًا</string>
+    <string name="payment_method_credit_terms">بالأجل</string>
+    <string name="payment_method_partial">جزئي</string>
+    <string name="payment_note">ملاحظة</string>
+    <string name="payment_full_balance">كامل الرصيد</string>
+    <string name="payment_confirm_title">تسجيل هذه الدفعة؟</string>
+    <string name="payment_confirm_text">تسجيل دفعة بمبلغ %1$s لـ %2$s؟ تُرسل إلى الخادم فور توفر الاتصال.</string>
+    <string name="amount_da">المبلغ (دج)</string>
+    <string name="paid">المدفوع</string>
+    <string name="balance">الرصيد</string>
+    <string name="debts_total">إجمالي المستحق</string>
+    <string name="debts_empty">لا توجد ديون مستحقة.</string>
+
+    <!-- المزامنة -->
+    <string name="sync_title">المزامنة</string>
+    <string name="sync_now">مزامنة الآن</string>
+    <string name="sync_running">جارٍ المزامنة…</string>
+    <string name="sync_pending_count">العمليات المعلّقة: %1$d</string>
+    <string name="sync_errors">أخطاء المزامنة</string>
+    <string name="sync_errors_count">أخطاء المزامنة: %1$d</string>
+    <string name="sync_no_errors">لا توجد أخطاء.</string>
+    <string name="sync_never">لم تتم المزامنة بعد</string>
+    <string name="sync_last">آخر مزامنة: %1$s</string>
+    <string name="sync_offline">لا يوجد اتصال. ستُرسل العمليات تلقائيًا لاحقًا.</string>
+    <string name="sync_explanation">يُحفظ عملك أولًا على هذا الهاتف ثم يُرسل تلقائيًا عند توفر الاتصال. لا يُحذف أي شيء رفضه الخادم دون قرارك.</string>
+    <string name="sync_pending_list">في انتظار الإرسال</string>
+    <string name="sync_will_retry">ستُرسل من جديد: %1$s</string>
+    <string name="sync_status_failed">مرفوضة</string>
+    <string name="sync_status_conflict">تعارض</string>
+    <string name="sync_conflict_explanation">عدّل شخص ما هذا العنصر على الخادم قبل وصول تعديلك، فلم يُطبَّق تعديلك. يعرض العنصر الآن نسخة الخادم: افتحه وأعد التعديل إن كان لا يزال ضروريًا.</string>
+    <string name="sync_dismiss">تجاهل</string>
+    <string name="sync_dismiss_title">تجاهل هذه العملية؟</string>
+    <string name="sync_dismiss_text">ستُزال العملية من قائمة الانتظار. لم تُسجَّل على الخادم. وتبقى في السجل على هذا الهاتف.</string>
+    <string name="sync_dismiss_financial">هذه عملية مالية (طلبية أو دفعة) ولم تُسجَّل على الخادم. تجاهلها يزيلها من قائمة الانتظار، وتبقى في السجل على هذا الهاتف. تأكد من تسجيلها بطريقة أخرى إن كانت لا تزال ضرورية.</string>
+    <string name="sync_dismissed">متجاهَلة</string>
+    <string name="sync_show_log">عرض السجل (%1$d)</string>
+    <string name="sync_hide_log">إخفاء السجل (%1$d)</string>
+    <string name="op_market_create">محل جديد</string>
+    <string name="op_market_update">تعديل محل</string>
+    <string name="op_note_create">ملاحظة جديدة</string>
+    <string name="op_visit_checkin">تسجيل الوصول</string>
+    <string name="op_visit_checkout">تسجيل المغادرة</string>
+    <string name="op_visit_cancel">إلغاء زيارة</string>
+    <string name="op_order_create">طلبية جديدة</string>
+    <string name="op_order_update">تعديل طلبية</string>
+    <string name="op_order_submit">إعادة إرسال طلبية</string>
+    <string name="op_order_cancel">إلغاء طلبية</string>
+    <string name="op_payment_create">دفعة</string>
+
+    <!-- مشاركة الموقع -->
+    <string name="location_title">الموقع المباشر</string>
+    <string name="location_on">تشارك موقعك</string>
+    <string name="location_off">لا تشارك موقعك</string>
+    <string name="location_explanation">عند التفعيل يرى مسؤولوك (المدير العام والمشرف) موقعك الحالي، ويُحدَّث كل 30 ثانية تقريبًا. لا تبدأ المشاركة من تلقاء نفسها أبدًا. إيقافها أو تسجيل الخروج يحذف موقعك من الخادم.</string>
+    <string name="location_last_sent">آخر إرسال في %1$s</string>
+    <string name="location_channel">مشاركة الموقع</string>
+    <string name="location_channel_description">يظهر أثناء مشاركة موقعك مع مسؤوليك.</string>
+    <string name="location_notification_title">تشارك موقعك</string>
+    <string name="location_notification_text">يرى مسؤولوك موقعك. المس «إيقاف» لإنهاء المشاركة.</string>
+    <string name="location_stop">إيقاف</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_account">الحساب</string>
+    <string name="settings_name">الاسم</string>
+    <string name="settings_username">اسم المستخدم</string>
+    <string name="settings_role">الدور</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_not_saved">غُيّرت على هذا الهاتف فقط: تعذر الاتصال بالخادم لحفظها في حسابك.</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_version">الإصدار</string>
+    <string name="settings_server">الخادم</string>
+
+    <!-- الأخطاء -->
+    <string name="err_generic">حدث خطأ. يرجى المحاولة مرة أخرى.</string>
+    <string name="err_network">تعذر الاتصال بالخادم. تحقق من الاتصال وأعد المحاولة.</string>
+    <string name="err_invalid_credentials">اسم المستخدم أو الهاتف أو كلمة المرور غير صحيح.</string>
+    <string name="err_rate_limited">محاولات كثيرة جدًا. انتظر قليلًا ثم أعد المحاولة.</string>
+    <string name="err_session_expired">انتهت جلستك. سجّل الدخول من جديد.</string>
+    <string name="err_version_conflict">عدّل شخص آخر هذه الطلبية. حدّث لتحميل آخر نسخة، وراجعها، ثم أعد إدخال تعديلاتك.</string>
+    <string name="err_duplicate_warning">توجد محلات مشابهة.</string>
+    <string name="err_overpayment">المبلغ يتجاوز الرصيد المتبقي.</string>
+    <string name="err_order_not_editable">لم يعد من الممكن تعديل هذه الطلبية.</string>
+    <string name="err_order_not_payable">لا يمكن تسجيل المدفوعات إلا بعد الموافقة على الطلبية.</string>
+    <string name="err_invalid_transition">هذا الإجراء غير ممكن في الحالة الحالية للطلبية.</string>
+    <string name="err_visit_already_open">لديك زيارة جارية. سجّل المغادرة أولًا.</string>
+    <string name="err_visit_not_open">لم تعد هذه الزيارة جارية.</string>
+    <string name="err_not_found">غير موجود. ربما حُذف، أو ليست لديك صلاحية الوصول إليه.</string>
+    <string name="err_forbidden">ليس لديك صلاحية للقيام بهذا.</string>
+    <string name="err_weak_password">يجب أن تتكون كلمة المرور من 8 إلى 128 حرفًا، وأن تحتوي على حرف واحد ورقم واحد على الأقل، وأن تختلف عن اسم المستخدم.</string>
+    <string name="err_password_reused">اختر كلمة مرور مختلفة عن الحالية.</string>
+    <string name="err_invalid_current_password">كلمة المرور الحالية غير صحيحة.</string>
+    <string name="err_product_inactive">أحد منتجات الطلبية لم يعد يُباع.</string>
+    <string name="err_market_archived">هذا المحل مؤرشف.</string>
+    <string name="err_internal">حدث خطأ في الخادم. يرجى المحاولة مرة أخرى.</string>
+    <string name="err_location_session_mismatch">أُعيد تشغيل مشاركة الموقع على جهاز آخر.</string>
+    <string name="err_location_throttled">تحديثات الموقع متقاربة جدًا.</string>
+    <string name="err_location_permission">لم يُمنح إذن تحديد الموقع.</string>
+    <string name="err_discount_exceeds_subtotal">لا يمكن أن يتجاوز التخفيض المجموع الفرعي.</string>
+    <string name="err_invalid_discount">التخفيض غير صالح.</string>
+    <string name="err_amount_too_large">المبلغ كبير جدًا.</string>
+    <string name="err_invalid_amount">أدخل مبلغًا أكبر من الصفر، مثل 1250.50.</string>
+    <string name="err_validation">بعض المعلومات ناقصة أو غير صالحة.</string>
+    <string name="err_depends_on_failed">لم تُرسل: تعتمد على عملية مرفوضة.</string>
+    <string name="err_device_has_unsynced">لدى حساب آخر عمليات لم تُرسل على هذا الهاتف. سجّل الدخول بذلك الحساب وزامِن أولًا.</string>
+    <string name="err_legal_outdated">حُدّثت الوثائق. اقرأ الإصدارات الجديدة ووافق عليها من جديد.</string>
+    <string name="err_insufficient_stock">المخزون غير كافٍ.</string>
+    <string name="err_name_too_short">حرفان على الأقل.</string>
+</resources>

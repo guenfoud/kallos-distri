@@ -1,0 +1,503 @@
+// Kallos Distri — Prisma schema (PostgreSQL: staging / production, e.g. Neon).
+//
+// Generated from schema.prisma by `npm run schema:sync`. The model section MUST stay
+// identical to schema.prisma; only the datasource block differs.
+//
+// DATABASE_URL        pooled connection string, used by the running API
+// DIRECT_DATABASE_URL direct (non-pooled) connection string, used by `prisma migrate`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_DATABASE_URL")
+}
+
+// ── MODELS (keep identical in both schema files) ─────────────────────────────
+
+model User {
+  id                 String    @id @default(uuid())
+  username           String    @unique
+  phone              String?   @unique
+  displayName        String
+  role               String // ceo | superviser | stocker | employee
+  passwordHash       String
+  isActive           Boolean   @default(true)
+  mustChangePassword Boolean   @default(true)
+  tokenVersion       Int       @default(0)
+  profileImagePath   String?
+  lastLoginAt        DateTime?
+  createdById        String?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  preferences        UserPreference?
+  refreshTokens      RefreshToken[]
+  marketsCreated     Market[]           @relation("MarketCreatedBy")
+  marketsResponsible Market[]           @relation("MarketResponsible")
+  marketsArchived    Market[]           @relation("MarketArchivedBy")
+  notesAuthored      MarketNote[]       @relation("NoteAuthor")
+  notesEdited        MarketNote[]       @relation("NoteEditedBy")
+  visits             Visit[]            @relation("VisitEmployee")
+  visitsEdited       Visit[]            @relation("VisitEditedBy")
+  stockMovements     StockMovement[]
+  orders             Order[]            @relation("OrderEmployee")
+  orderEvents        OrderStatusEvent[]
+  payments           Payment[]
+  paymentAudits      PaymentAudit[]
+  priceChanges       PriceHistory[]
+  syncOperations     SyncOperation[]
+  auditEvents        AuditEvent[]
+  legalAcceptances   LegalAcceptance[]
+  location           EmployeeLocation?
+
+  @@index([role])
+}
+
+model UserPreference {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  language  String   @default("fr") // en | fr | ar
+  theme     String   @default("system") // light | dark | system
+  navOrder  String   @default("[]") // JSON array of section keys
+  favorites String   @default("[]") // JSON array of section keys
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model RefreshToken {
+  id           String    @id @default(uuid())
+  userId       String
+  tokenHash    String    @unique
+  familyId     String
+  expiresAt    DateTime
+  revokedAt    DateTime?
+  replacedById String?
+  userAgent    String?
+  createdAt    DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([familyId])
+}
+
+model CompanySettings {
+  id        Int      @id @default(1)
+  name      String   @default("Kallos Distri")
+  logoPath  String?
+  address   String?
+  phone     String?
+  timezone  String   @default("Africa/Algiers")
+  updatedAt DateTime @updatedAt
+}
+
+model ProductCategory {
+  id        String    @id @default(uuid())
+  name      String    @unique
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  products  Product[]
+}
+
+model Product {
+  id                String   @id @default(uuid())
+  name              String
+  categoryId        String?
+  brand             String?
+  description       String?
+  imagePath         String?
+  sizeWeight        String?
+  countryOfOrigin   String?
+  basePriceCentimes Int
+  lowStockThreshold Int?
+  isActive          Boolean  @default(true)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  category       ProductCategory?        @relation(fields: [categoryId], references: [id])
+  batches        ProductBatch[]
+  stockLevels    StockLevel[]
+  stockMovements StockMovement[]
+  priceHistory   PriceHistory[]
+  marketPrices   MarketPriceAdjustment[]
+  orderItems     OrderItem[]
+
+  @@index([categoryId])
+  @@index([updatedAt])
+}
+
+model ProductBatch {
+  id         String   @id @default(uuid())
+  productId  String
+  code       String?
+  qty        Int?
+  expiryDate DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  product        Product         @relation(fields: [productId], references: [id])
+  stockLevels    StockLevel[]
+  stockMovements StockMovement[]
+
+  @@index([productId])
+  @@index([expiryDate])
+}
+
+model MarketPriceAdjustment {
+  id            String   @id @default(uuid())
+  marketId      String
+  productId     String
+  priceCentimes Int
+  updatedById   String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  market  Market  @relation(fields: [marketId], references: [id])
+  product Product @relation(fields: [productId], references: [id])
+
+  @@unique([marketId, productId])
+  @@index([updatedAt])
+}
+
+// Append-only. marketId is null for base-price changes.
+model PriceHistory {
+  id               String   @id @default(uuid())
+  productId        String
+  marketId         String?
+  oldPriceCentimes Int?
+  newPriceCentimes Int?
+  userId           String
+  createdAt        DateTime @default(now())
+
+  product Product @relation(fields: [productId], references: [id])
+  user    User    @relation(fields: [userId], references: [id])
+
+  @@index([productId, createdAt])
+}
+
+model Market {
+  id                    String    @id @default(uuid())
+  name                  String
+  nameKey               String
+  phone                 String?
+  phoneKey              String?
+  ownerName             String?
+  address               String?
+  wilaya                String?
+  municipality          String?
+  lat                   Float?
+  lng                   Float?
+  createdById           String
+  responsibleEmployeeId String?
+  isActive              Boolean   @default(true)
+  archivedById          String?
+  archivedAt            DateTime?
+  clientUuid            String?   @unique
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  createdBy           User                    @relation("MarketCreatedBy", fields: [createdById], references: [id])
+  responsibleEmployee User?                   @relation("MarketResponsible", fields: [responsibleEmployeeId], references: [id])
+  archivedBy          User?                   @relation("MarketArchivedBy", fields: [archivedById], references: [id])
+  notes               MarketNote[]
+  visits              Visit[]
+  orders              Order[]
+  priceAdjustments    MarketPriceAdjustment[]
+
+  @@index([nameKey])
+  @@index([phoneKey])
+  @@index([wilaya, municipality])
+  @@index([responsibleEmployeeId])
+  @@index([updatedAt])
+}
+
+model MarketNote {
+  id          String    @id @default(uuid())
+  marketId    String
+  authorId    String
+  content     String
+  photoPath   String?
+  editedById  String?
+  editedAt    DateTime?
+  deletedAt   DateTime?
+  clientUuid  String?   @unique
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  market   Market @relation(fields: [marketId], references: [id])
+  author   User   @relation("NoteAuthor", fields: [authorId], references: [id])
+  editedBy User?  @relation("NoteEditedBy", fields: [editedById], references: [id])
+
+  @@index([marketId])
+  @@index([updatedAt])
+}
+
+// One open visit per employee: enforced in the check-in transaction AND by the
+// partial unique index "Visit_one_open_per_employee" (raw SQL).
+model Visit {
+  id           String    @id @default(uuid())
+  employeeId   String
+  marketId     String
+  checkInAt    DateTime  @default(now())
+  checkOutAt   DateTime?
+  result       String? // order_placed | no_order | market_closed | owner_absent | owner_refused | other
+  status       String    @default("open") // open | completed | cancelled | auto_closed
+  cancelReason String?
+  notes        String?
+  lat          Float?
+  lng          Float?
+  editedById   String?
+  editedAt     DateTime?
+  clientUuid   String    @unique @default(uuid())
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  employee User   @relation("VisitEmployee", fields: [employeeId], references: [id])
+  market   Market @relation(fields: [marketId], references: [id])
+  editedBy User?  @relation("VisitEditedBy", fields: [editedById], references: [id])
+
+  @@index([employeeId, status])
+  @@index([marketId])
+  @@index([checkInAt])
+  @@index([updatedAt])
+}
+
+// Cached balance per (product, batch). Null-safe uniqueness on
+// (productId, batchId) is the raw index "StockLevel_productId_batchId_nullsafe_key".
+model StockLevel {
+  id        String   @id @default(uuid())
+  productId String
+  batchId   String?
+  qtyOnHand Int      @default(0)
+  updatedAt DateTime @updatedAt
+
+  product Product       @relation(fields: [productId], references: [id])
+  batch   ProductBatch? @relation(fields: [batchId], references: [id])
+
+  @@index([productId, batchId])
+}
+
+// Append-only movement ledger; StockLevel is updated in the same transaction.
+model StockMovement {
+  id           String   @id @default(uuid())
+  productId    String
+  batchId      String?
+  qty          Int // signed
+  type         String // in_manual | in_production | out_delivery | deduction | damaged | missing | correction | return_adjustment | expiry_writeoff
+  reason       String?
+  balanceAfter Int
+  orderId      String?
+  userId       String
+  clientUuid   String   @unique @default(uuid())
+  createdAt    DateTime @default(now())
+
+  product Product       @relation(fields: [productId], references: [id])
+  batch   ProductBatch? @relation(fields: [batchId], references: [id])
+  user    User          @relation(fields: [userId], references: [id])
+
+  @@index([productId, createdAt])
+  @@index([createdAt])
+}
+
+model Order {
+  id                String    @id // equals clientUuid
+  orderNumber       String    @unique // ORD-YYYYMM-NNNNN
+  marketId          String
+  employeeId        String
+  status            String    @default("submitted") // submitted | approved | rejected | prepared | delivered | cancelled
+  paymentMethod     String // cash_on_delivery | credit | partial
+  discountType      String    @default("none") // none | fixed | percent
+  discountValue     Int       @default(0) // fixed: centimes · percent: basis points (250 = 2.50 %)
+  subtotalCentimes  Int
+  discountCentimes  Int
+  totalCentimes     Int
+  notes             String?
+  rejectionNote     String?
+  cancelReason      String?
+  deliveredAt       DateTime?
+  deliveredById     String?
+  deliveryPhotoPath String?
+  version           Int       @default(1)
+  clientUuid        String    @unique
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  market       Market             @relation(fields: [marketId], references: [id])
+  employee     User               @relation("OrderEmployee", fields: [employeeId], references: [id])
+  items        OrderItem[]
+  statusEvents OrderStatusEvent[]
+  invoice      Invoice?
+
+  @@index([employeeId])
+  @@index([marketId])
+  @@index([status])
+  @@index([createdAt])
+  @@index([updatedAt])
+}
+
+// Prices are snapshotted at order time and never recomputed afterwards.
+model OrderItem {
+  id                String   @id @default(uuid())
+  orderId           String
+  productId         String
+  qty               Int
+  unitPriceCentimes Int
+  lineTotalCentimes Int
+  priceSource       String // explicit | market | base
+  createdAt         DateTime @default(now())
+
+  order   Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product Product @relation(fields: [productId], references: [id])
+
+  @@index([orderId])
+  @@index([productId])
+}
+
+// Append-only audit of every order transition.
+model OrderStatusEvent {
+  id         String   @id @default(uuid())
+  orderId    String
+  fromStatus String?
+  toStatus   String
+  actorId    String
+  note       String?
+  createdAt  DateTime @default(now())
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  actor User  @relation(fields: [actorId], references: [id])
+
+  @@index([orderId, createdAt])
+}
+
+model Invoice {
+  id            String    @id @default(uuid())
+  orderId       String    @unique
+  invoiceNumber String    @unique // INV-YYYYMM-NNNNN
+  issuedAt      DateTime  @default(now())
+  snapshot      String // immutable JSON once the order leaves the editable states
+  reprintCount  Int       @default(0)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  order    Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  payments Payment[]
+
+  @@index([updatedAt])
+}
+
+model Payment {
+  id             String   @id @default(uuid())
+  invoiceId      String
+  amountCentimes Int
+  method         String // cash | credit_terms | partial
+  note           String?
+  userId         String
+  paidAt         DateTime @default(now())
+  clientUuid     String   @unique @default(uuid())
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  invoice Invoice        @relation(fields: [invoiceId], references: [id])
+  user    User           @relation(fields: [userId], references: [id])
+  audits  PaymentAudit[]
+
+  @@index([invoiceId])
+  @@index([paidAt])
+  @@index([updatedAt])
+}
+
+model PaymentAudit {
+  id        String   @id @default(uuid())
+  paymentId String
+  action    String // create | correct
+  before    String?
+  after     String?
+  actorId   String
+  createdAt DateTime @default(now())
+
+  payment Payment @relation(fields: [paymentId], references: [id])
+  actor   User    @relation(fields: [actorId], references: [id])
+
+  @@index([paymentId])
+}
+
+// Server-side de-duplication store for offline sync operations.
+model SyncOperation {
+  id           String   @id @default(uuid())
+  clientUuid   String   @unique
+  userId       String
+  opType       String
+  payloadHash  String
+  resultStatus String // applied | rejected | conflict
+  resultJson   String
+  createdAt    DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+
+  @@index([userId, createdAt])
+}
+
+model AuditEvent {
+  id         String   @id @default(uuid())
+  actorId    String?
+  entityType String
+  entityId   String
+  action     String
+  before     String?
+  after      String?
+  createdAt  DateTime @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id])
+
+  @@index([createdAt])
+  @@index([entityType, entityId])
+  @@index([actorId, createdAt])
+}
+
+model LegalAcceptance {
+  id         String   @id @default(uuid())
+  userId     String
+  document   String // terms | privacy
+  version    String
+  acceptedAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, document, version])
+}
+
+// Atomic document numbering: id "ORD-202612" / "INV-202612" → last value used.
+model DocumentSequence {
+  id    String @id
+  value Int
+}
+
+// Latest fix only — deleted when sharing stops. No history is kept.
+model EmployeeLocation {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  sessionId String
+  lat       Float?
+  lng       Float?
+  accuracy  Float?
+  status    String // live | unavailable
+  startedAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// DB-backed image storage (UPLOAD_DRIVER=db). name = basename under /uploads/files/.
+model UploadBlob {
+  name        String   @id
+  data        Bytes
+  contentType String
+  size        Int
+  createdById String?
+  createdAt   DateTime @default(now())
+}

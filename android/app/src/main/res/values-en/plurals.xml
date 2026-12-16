@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="logout_unsynced">
+        <item quantity="one">%1$d operation has not been sent yet. It stays on this phone and will be sent the next time you sign in with this account. Until then, no other account can sign in on this phone.</item>
+        <item quantity="other">%1$d operations have not been sent yet. They stay on this phone and will be sent the next time you sign in with this account. Until then, no other account can sign in on this phone.</item>
+    </plurals>
+    <plurals name="markets_without_location">
+        <item quantity="one">%1$d market has no location and is not on the map.</item>
+        <item quantity="other">%1$d markets have no location and are not on the map.</item>
+    </plurals>
+    <plurals name="reorder_skipped">
+        <item quantity="one">%1$d product is no longer sold and was left out.</item>
+        <item quantity="other">%1$d products are no longer sold and were left out.</item>
+    </plurals>
+    <plurals name="debts_row">
+        <item quantity="one">%1$d invoice · total %2$s · paid %3$s</item>
+        <item quantity="other">%1$d invoices · total %2$s · paid %3$s</item>
+    </plurals>
+    <plurals name="debts_days_unpaid">
+        <item quantity="one">Oldest delivery unpaid for %1$d day</item>
+        <item quantity="other">Oldest delivery unpaid for %1$d days</item>
+    </plurals>
+    <plurals name="sync_order_lines">
+        <item quantity="one">%1$d product</item>
+        <item quantity="other">%1$d products</item>
+    </plurals>
+</resources>

@@ -1,0 +1,55 @@
+{
+  "name": "kallos-distri-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kallos Distri REST API (Express 5 + Prisma)",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "prisma generate && tsx watch src/index.ts",
+    "build": "prisma generate --schema prisma/schema.postgres.prisma && tsc -p tsconfig.build.json",
+    "build:sqlite": "prisma generate && tsc -p tsconfig.build.json",
+    "start": "prisma migrate deploy --schema prisma/schema.postgres.prisma && node dist/index.js",
+    "start:local": "node dist/index.js",
+    "typecheck": "prisma generate && tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push --skip-generate && tsx scripts/sqlite-extra-indexes.ts",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:seed:demo": "tsx prisma/seed.ts --demo",
+    "db:setup": "prisma generate && npm run db:push && npm run db:seed",
+    "db:pg:migrate": "prisma migrate deploy --schema prisma/schema.postgres.prisma",
+    "db:pg:sql": "prisma migrate diff --from-empty --to-schema-datamodel prisma/schema.postgres.prisma --script",
+    "schema:sync": "tsx scripts/schemas.ts --write",
+    "schema:check": "tsx scripts/schemas.ts --check",
+    "test": "prisma generate && vitest run",
+    "test:pg": "tsx scripts/test-pg.ts",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "argon2": "^0.45.3",
+    "cors": "^2.8.6",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "pdfkit": "^0.21.0",
+    "prisma": "6.19.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^24.0.0",
+    "@types/pdfkit": "^0.17.7",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

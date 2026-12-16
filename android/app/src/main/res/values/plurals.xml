@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="fr">
+    <plurals name="logout_unsynced">
+        <item quantity="one">%1$d opération n\'a pas encore été envoyée. Elle reste sur ce téléphone et sera envoyée à votre prochaine connexion avec ce compte. D\'ici là, aucun autre compte ne peut se connecter sur ce téléphone.</item>
+        <item quantity="many">%1$d opérations n\'ont pas encore été envoyées. Elles restent sur ce téléphone et seront envoyées à votre prochaine connexion avec ce compte. D\'ici là, aucun autre compte ne peut se connecter sur ce téléphone.</item>
+        <item quantity="other">%1$d opérations n\'ont pas encore été envoyées. Elles restent sur ce téléphone et seront envoyées à votre prochaine connexion avec ce compte. D\'ici là, aucun autre compte ne peut se connecter sur ce téléphone.</item>
+    </plurals>
+    <plurals name="markets_without_location">
+        <item quantity="one">%1$d magasin n\'a pas d\'emplacement et n\'est pas sur la carte.</item>
+        <item quantity="many">%1$d magasins n\'ont pas d\'emplacement et ne sont pas sur la carte.</item>
+        <item quantity="other">%1$d magasins n\'ont pas d\'emplacement et ne sont pas sur la carte.</item>
+    </plurals>
+    <plurals name="reorder_skipped">
+        <item quantity="one">%1$d produit n\'est plus en vente et n\'a pas été repris.</item>
+        <item quantity="many">%1$d produits ne sont plus en vente et n\'ont pas été repris.</item>
+        <item quantity="other">%1$d produits ne sont plus en vente et n\'ont pas été repris.</item>
+    </plurals>
+    <plurals name="debts_row">
+        <item quantity="one">%1$d facture · total %2$s · payé %3$s</item>
+        <item quantity="many">%1$d factures · total %2$s · payé %3$s</item>
+        <item quantity="other">%1$d factures · total %2$s · payé %3$s</item>
+    </plurals>
+    <plurals name="debts_days_unpaid">
+        <item quantity="one">Plus ancienne livraison impayée depuis %1$d jour</item>
+        <item quantity="many">Plus ancienne livraison impayée depuis %1$d jours</item>
+        <item quantity="other">Plus ancienne livraison impayée depuis %1$d jours</item>
+    </plurals>
+    <plurals name="sync_order_lines">
+        <item quantity="one">%1$d produit</item>
+        <item quantity="many">%1$d produits</item>
+        <item quantity="other">%1$d produits</item>
+    </plurals>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="logout_unsynced">
+        <item quantity="zero">لم تُرسل %1$d عملية بعد. ستبقى على هذا الهاتف وتُرسل عند تسجيل دخولك القادم بهذا الحساب. وإلى ذلك الحين لا يمكن لأي حساب آخر تسجيل الدخول على هذا الهاتف.</item>
+        <item quantity="one">لم تُرسل %1$d عملية بعد. ستبقى على هذا الهاتف وتُرسل عند تسجيل دخولك القادم بهذا الحساب. وإلى ذلك الحين لا يمكن لأي حساب آخر تسجيل الدخول على هذا الهاتف.</item>
+        <item quantity="two">لم تُرسل %1$d عمليتان بعد. ستبقيان على هذا الهاتف وتُرسلان عند تسجيل دخولك القادم بهذا الحساب. وإلى ذلك الحين لا يمكن لأي حساب آخر تسجيل الدخول على هذا الهاتف.</item>
+        <item quantity="few">لم تُرسل %1$d عمليات بعد. ستبقى على هذا الهاتف وتُرسل عند تسجيل دخولك القادم بهذا الحساب. وإلى ذلك الحين لا يمكن لأي حساب آخر تسجيل الدخول على هذا الهاتف.</item>
+        <item quantity="many">لم تُرسل %1$d عملية بعد. ستبقى على هذا الهاتف وتُرسل عند تسجيل دخولك القادم بهذا الحساب. وإلى ذلك الحين لا يمكن لأي حساب آخر تسجيل الدخول على هذا الهاتف.</item>
+        <item quantity="other">لم تُرسل %1$d عملية بعد. ستبقى على هذا الهاتف وتُرسل عند تسجيل دخولك القادم بهذا الحساب. وإلى ذلك الحين لا يمكن لأي حساب آخر تسجيل الدخول على هذا الهاتف.</item>
+    </plurals>
+    <plurals name="markets_without_location">
+        <item quantity="zero">%1$d محل بدون موقع ولا تظهر على الخريطة.</item>
+        <item quantity="one">%1$d محل بدون موقع ولا يظهر على الخريطة.</item>
+        <item quantity="two">%1$d محلان بدون موقع ولا يظهران على الخريطة.</item>
+        <item quantity="few">%1$d محلات بدون موقع ولا تظهر على الخريطة.</item>
+        <item quantity="many">%1$d محلًا بدون موقع ولا تظهر على الخريطة.</item>
+        <item quantity="other">%1$d محل بدون موقع ولا تظهر على الخريطة.</item>
+    </plurals>
+    <plurals name="reorder_skipped">
+        <item quantity="zero">%1$d منتج لم تعد تُباع ولم تُنسخ.</item>
+        <item quantity="one">%1$d منتج لم يعد يُباع ولم يُنسخ.</item>
+        <item quantity="two">%1$d منتجان لم يعودا يُباعان ولم يُنسخا.</item>
+        <item quantity="few">%1$d منتجات لم تعد تُباع ولم تُنسخ.</item>
+        <item quantity="many">%1$d منتجًا لم تعد تُباع ولم تُنسخ.</item>
+        <item quantity="other">%1$d منتج لم تعد تُباع ولم تُنسخ.</item>
+    </plurals>
+    <plurals name="debts_row">
+        <item quantity="zero">%1$d فاتورة · المجموع %2$s · المدفوع %3$s</item>
+        <item quantity="one">%1$d فاتورة · المجموع %2$s · المدفوع %3$s</item>
+        <item quantity="two">%1$d فاتورتان · المجموع %2$s · المدفوع %3$s</item>
+        <item quantity="few">%1$d فواتير · المجموع %2$s · المدفوع %3$s</item>
+        <item quantity="many">%1$d فاتورة · المجموع %2$s · المدفوع %3$s</item>
+        <item quantity="other">%1$d فاتورة · المجموع %2$s · المدفوع %3$s</item>
+    </plurals>
+    <plurals name="debts_days_unpaid">
+        <item quantity="zero">أقدم تسليم غير مدفوع منذ %1$d يوم</item>
+        <item quantity="one">أقدم تسليم غير مدفوع منذ %1$d يوم</item>
+        <item quantity="two">أقدم تسليم غير مدفوع منذ %1$d يومين</item>
+        <item quantity="few">أقدم تسليم غير مدفوع منذ %1$d أيام</item>
+        <item quantity="many">أقدم تسليم غير مدفوع منذ %1$d يومًا</item>
+        <item quantity="other">أقدم تسليم غير مدفوع منذ %1$d يوم</item>
+    </plurals>
+    <plurals name="sync_order_lines">
+        <item quantity="zero">%1$d منتج</item>
+        <item quantity="one">%1$d منتج</item>
+        <item quantity="two">%1$d منتجان</item>
+        <item quantity="few">%1$d منتجات</item>
+        <item quantity="many">%1$d منتجًا</item>
+        <item quantity="other">%1$d منتج</item>
+    </plurals>
+</resources>

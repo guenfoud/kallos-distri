@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="fr">
+    <string name="app_name" translatable="false">Kallos Distri</string>
+
+    <!-- commun -->
+    <string name="back">Retour</string>
+    <string name="cancel">Annuler</string>
+    <string name="choose">Choisir</string>
+    <string name="clear">Effacer</string>
+    <string name="discard">Abandonner</string>
+    <string name="edit">Modifier</string>
+    <string name="open">Ouvrir</string>
+    <string name="reason">Motif</string>
+    <string name="refresh">Actualiser</string>
+    <string name="remove">Retirer</string>
+    <string name="retry">Réessayer</string>
+    <string name="save">Enregistrer</string>
+    <string name="search">Rechercher</string>
+    <string name="filter_all">Toutes</string>
+    <string name="view_list">Liste</string>
+    <string name="view_map">Carte</string>
+    <string name="badge_not_synced">Pas encore synchronisé</string>
+    <string name="badge_waiting_sync">En attente d\'envoi</string>
+    <string name="offline_copy">Copie hors ligne du %1$s.</string>
+    <string name="offline_saved_hint">Enregistré d\'abord sur ce téléphone, puis envoyé au serveur dès qu\'une connexion est disponible.</string>
+    <string name="unsaved_title">Abandonner les modifications ?</string>
+    <string name="unsaved_text">Vos modifications ne sont pas enregistrées. Quitter sans enregistrer ?</string>
+
+    <!-- navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_markets">Magasins</string>
+    <string name="nav_orders">Commandes</string>
+    <string name="nav_visits">Visites</string>
+    <string name="nav_products">Produits</string>
+    <string name="nav_debts">Créances</string>
+    <string name="nav_inventory">Stock</string>
+    <string name="nav_more">Plus</string>
+    <string name="settings">Paramètres</string>
+
+    <!-- rôles -->
+    <string name="role_ceo">Directeur général</string>
+    <string name="role_superviser">Superviseur</string>
+    <string name="role_stocker">Magasinier</string>
+    <string name="role_employee">Employé</string>
+
+    <!-- connexion, mot de passe, mentions légales -->
+    <string name="login_subtitle">Gestion de la distribution</string>
+    <string name="login_identifier">Nom d\'utilisateur ou téléphone</string>
+    <string name="login_password">Mot de passe</string>
+    <string name="login_submit">Se connecter</string>
+    <string name="login_signing_in">Connexion…</string>
+    <string name="server_label">Serveur : %1$s</string>
+    <string name="session_expired_notice">Votre session a pris fin (déconnexion ailleurs ou mot de passe modifié). Reconnectez-vous.</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="logout_confirm">Se déconnecter de Kallos Distri sur ce téléphone ?</string>
+    <string name="password_show">Afficher</string>
+    <string name="password_hide">Masquer</string>
+    <string name="password_change">Changer le mot de passe</string>
+    <string name="password_current">Mot de passe actuel</string>
+    <string name="password_new">Nouveau mot de passe</string>
+    <string name="password_confirm">Confirmer le nouveau mot de passe</string>
+    <string name="password_policy">8 à 128 caractères, au moins une lettre et un chiffre, différent de votre nom d\'utilisateur.</string>
+    <string name="password_mismatch">Les deux mots de passe ne correspondent pas.</string>
+    <string name="password_must_change_title">Choisissez un nouveau mot de passe</string>
+    <string name="password_must_change_text">Vous vous êtes connecté avec un mot de passe temporaire. Choisissez votre propre mot de passe pour continuer.</string>
+    <string name="password_changed">Mot de passe modifié. Vos autres appareils ont été déconnectés.</string>
+    <string name="password_signs_out_others">Changer de mot de passe vous déconnecte de vos autres appareils.</string>
+    <string name="legal_title">Mentions légales</string>
+    <string name="legal_gate_title">Conditions d\'utilisation et confidentialité</string>
+    <string name="legal_gate_text">Veuillez lire et accepter ces documents pour utiliser Kallos Distri.</string>
+    <string name="legal_accept_terms">J\'ai lu et j\'accepte les conditions d\'utilisation (version %1$s)</string>
+    <string name="legal_accept_privacy">J\'ai lu et j\'accepte la politique de confidentialité (version %1$s)</string>
+    <string name="legal_accept">Accepter et continuer</string>
+    <string name="legal_terms">Conditions d\'utilisation</string>
+    <string name="legal_privacy">Politique de confidentialité</string>
+    <string name="legal_version">Version %1$s</string>
+
+    <!-- tableau de bord -->
+    <string name="dashboard_hello">Bonjour %1$s (%2$s)</string>
+    <string name="dashboard_current_visit">Visite en cours</string>
+    <string name="dashboard_no_open_visit">Aucune visite en cours.</string>
+    <string name="dashboard_open_visit_at">Visite chez %1$s depuis %2$s</string>
+    <string name="dashboard_active_markets">Magasins actifs</string>
+    <string name="dashboard_orders_submitted">Commandes soumises</string>
+    <string name="dashboard_orders_approved">Commandes approuvées</string>
+    <string name="dashboard_orders_prepared">Commandes préparées</string>
+    <string name="dashboard_orders_rejected">Commandes rejetées</string>
+    <string name="dashboard_low_stock">Produits en stock bas</string>
+
+    <!-- magasins -->
+    <string name="market">Magasin</string>
+    <string name="market_new">Nouveau magasin</string>
+    <string name="market_name">Nom</string>
+    <string name="market_owner">Propriétaire</string>
+    <string name="market_phone">Téléphone</string>
+    <string name="market_address">Adresse</string>
+    <string name="market_place">Lieu</string>
+    <string name="market_wilaya">Wilaya</string>
+    <string name="market_municipality">Commune</string>
+    <string name="market_archived">Archivé</string>
+    <string name="market_call">Appeler</string>
+    <string name="market_directions">Itinéraire</string>
+    <string name="market_location">Emplacement</string>
+    <string name="market_location_hint">Touchez la carte pour placer le magasin, ou utilisez votre position actuelle.</string>
+    <string name="market_assign_to_me">Me désigner comme employé responsable</string>
+    <string name="market_notes">Notes</string>
+    <string name="market_recent_orders">Commandes récentes</string>
+    <string name="market_recent_visits">Visites récentes</string>
+    <string name="markets_empty">Aucun magasin.</string>
+    <string name="markets_mine">Les miens</string>
+    <string name="use_my_location">Utiliser ma position</string>
+    <string name="locating">Localisation…</string>
+    <string name="location_unavailable">Votre position n\'est pas disponible. Activez la localisation et réessayez, ou touchez la carte.</string>
+    <string name="duplicate_title">Des magasins semblables existent déjà</string>
+    <string name="duplicate_text">Ces magasins ressemblent à celui que vous créez (même nom, même téléphone ou tout proche). Ouvrez l\'un d\'eux, ou créez quand même le nouveau magasin.</string>
+    <string name="create_anyway">C\'est un autre magasin — créer quand même</string>
+    <string name="note_add">Nouvelle note</string>
+    <string name="notes_empty">Aucune note pour l\'instant.</string>
+
+    <!-- visites -->
+    <string name="visit_checkin">Pointer l\'arrivée</string>
+    <string name="visit_checkout">Pointer le départ</string>
+    <string name="visit_cancel">Annuler la visite</string>
+    <string name="visit_cancel_text">Indiquez le motif de l\'annulation de cette visite.</string>
+    <string name="visit_how_to_checkin">Ouvrez un magasin et touchez « Pointer l\'arrivée » en arrivant.</string>
+    <string name="visit_open_elsewhere">Vous avez une visite en cours chez %1$s.</string>
+    <string name="visit_started_at">Depuis %1$s</string>
+    <string name="visit_result">Résultat</string>
+    <string name="visit_notes">Notes</string>
+    <string name="visits_recent">Visites récentes</string>
+    <string name="visits_empty">Aucune visite pour l\'instant.</string>
+    <string name="visit_status_open">En cours</string>
+    <string name="visit_status_completed">Terminée</string>
+    <string name="visit_status_cancelled">Annulée</string>
+    <string name="visit_status_auto_closed">Clôturée automatiquement</string>
+    <string name="visit_result_order_placed">Commande passée</string>
+    <string name="visit_result_no_order">Pas de commande</string>
+    <string name="visit_result_market_closed">Magasin fermé</string>
+    <string name="visit_result_owner_absent">Propriétaire absent</string>
+    <string name="visit_result_owner_refused">Refus du propriétaire</string>
+    <string name="visit_result_other">Autre</string>
+
+    <!-- produits et stock -->
+    <string name="products_empty">Aucun produit.</string>
+    <string name="stock_qty">En stock : %1$d</string>
+    <string name="stock_low">Stock bas : %1$d</string>
+    <string name="inventory_low">Bas</string>
+    <string name="inventory_low_only">Stock bas uniquement</string>
+    <string name="inventory_nearest_expiry">Péremption la plus proche : %1$s</string>
+    <string name="inventory_threshold">Seuil : %1$d</string>
+
+    <!-- commandes -->
+    <string name="order">Commande</string>
+    <string name="order_new">Nouvelle commande</string>
+    <string name="order_edit">Modifier la commande</string>
+    <string name="order_submit">Soumettre la commande</string>
+    <string name="order_resubmit">Soumettre de nouveau</string>
+    <string name="order_cancel">Annuler la commande</string>
+    <string name="order_cancel_text">La commande sera annulée. Cette action est irréversible.</string>
+    <string name="order_cancel_reason">Motif de l\'annulation</string>
+    <string name="order_reorder">Commander à nouveau</string>
+    <string name="order_lines">Articles</string>
+    <string name="order_no_lines">Aucun produit pour l\'instant.</string>
+    <string name="order_add_product">Ajouter un produit</string>
+    <string name="order_not_numbered">Pas encore numérotée (en attente d\'envoi)</string>
+    <string name="order_employee">Employé</string>
+    <string name="order_created">Créée le</string>
+    <string name="order_invoice">Facture</string>
+    <string name="order_delivered_at">Livrée le</string>
+    <string name="order_notes">Notes</string>
+    <string name="order_payment_method">Mode de paiement</string>
+    <string name="order_payment_cod">Paiement à la livraison</string>
+    <string name="order_payment_credit">Crédit</string>
+    <string name="order_payment_partial">Paiement partiel</string>
+    <string name="order_rejection_note">Rejetée : %1$s</string>
+    <string name="order_has_sync_problem">Le serveur a refusé la dernière modification : %1$s</string>
+    <string name="order_prices_estimate">Les prix sont estimés jusqu\'à la confirmation de la commande par le serveur.</string>
+    <string name="order_prices_note">Aperçu : le serveur calcule les totaux définitifs à l\'enregistrement de la commande.</string>
+    <string name="orders_empty">Aucune commande.</string>
+    <string name="orders_process_on_web">L\'approbation, la préparation et la livraison des commandes se font dans le tableau de bord web.</string>
+    <string name="choose_market">Choisir un magasin</string>
+    <string name="qty">Qté</string>
+    <string name="subtotal">Sous-total</string>
+    <string name="discount">Remise</string>
+    <string name="discount_type">Type de remise</string>
+    <string name="discount_none">Sans remise</string>
+    <string name="discount_fixed">Montant fixe</string>
+    <string name="discount_percent">Pourcentage</string>
+    <string name="discount_amount_da">Remise (DA)</string>
+    <string name="discount_percent_value" formatted="false">Remise (%)</string>
+    <string name="total">Total</string>
+    <string name="status_submitted">Soumise</string>
+    <string name="status_approved">Approuvée</string>
+    <string name="status_prepared">Préparée</string>
+    <string name="status_delivered">Livrée</string>
+    <string name="status_rejected">Rejetée</string>
+    <string name="status_cancelled">Annulée</string>
+
+    <!-- paiements et créances -->
+    <string name="payments">Paiements</string>
+    <string name="payments_none">Aucun paiement pour l\'instant.</string>
+    <string name="payment_record">Enregistrer un paiement</string>
+    <string name="payment_method">Mode</string>
+    <string name="payment_method_cash">Espèces</string>
+    <string name="payment_method_credit_terms">À crédit</string>
+    <string name="payment_method_partial">Partiel</string>
+    <string name="payment_note">Remarque</string>
+    <string name="payment_full_balance">Tout le solde</string>
+    <string name="payment_confirm_title">Enregistrer ce paiement ?</string>
+    <string name="payment_confirm_text">Enregistrer un paiement de %1$s pour %2$s ? Il sera envoyé au serveur dès qu\'une connexion est disponible.</string>
+    <string name="amount_da">Montant (DA)</string>
+    <string name="paid">Payé</string>
+    <string name="balance">Solde</string>
+    <string name="debts_total">Total dû</string>
+    <string name="debts_empty">Aucune créance en cours.</string>
+
+    <!-- synchronisation -->
+    <string name="sync_title">Synchronisation</string>
+    <string name="sync_now">Synchroniser</string>
+    <string name="sync_running">Synchronisation…</string>
+    <string name="sync_pending_count">Opérations en attente : %1$d</string>
+    <string name="sync_errors">Erreurs de synchronisation</string>
+    <string name="sync_errors_count">Erreurs de synchronisation : %1$d</string>
+    <string name="sync_no_errors">Aucune erreur.</string>
+    <string name="sync_never">Pas encore synchronisé</string>
+    <string name="sync_last">Dernière synchronisation : %1$s</string>
+    <string name="sync_offline">Pas de connexion. Les opérations seront envoyées automatiquement plus tard.</string>
+    <string name="sync_explanation">Votre travail est d\'abord enregistré sur ce téléphone, puis envoyé automatiquement dès qu\'une connexion est disponible. Rien de ce que le serveur a refusé n\'est supprimé sans votre décision.</string>
+    <string name="sync_pending_list">En attente d\'envoi</string>
+    <string name="sync_will_retry">Sera renvoyée : %1$s</string>
+    <string name="sync_status_failed">Refusée</string>
+    <string name="sync_status_conflict">Conflit</string>
+    <string name="sync_conflict_explanation">Quelqu\'un a modifié cet élément sur le serveur avant l\'arrivée de votre modification : elle n\'a pas été appliquée. L\'élément affiche maintenant la version du serveur ; ouvrez-le et refaites la modification si elle est toujours nécessaire.</string>
+    <string name="sync_dismiss">Écarter</string>
+    <string name="sync_dismiss_title">Écarter cette opération ?</string>
+    <string name="sync_dismiss_text">L\'opération sera retirée de la file d\'attente. Elle n\'a pas été enregistrée sur le serveur. Elle reste dans l\'historique de ce téléphone.</string>
+    <string name="sync_dismiss_financial">Il s\'agit d\'une opération financière (commande ou paiement). Elle n\'a PAS été enregistrée sur le serveur. L\'écarter la retire de la file d\'attente ; elle reste dans l\'historique de ce téléphone. Assurez-vous qu\'elle soit enregistrée autrement si elle est toujours nécessaire.</string>
+    <string name="sync_dismissed">Écartée</string>
+    <string name="sync_show_log">Afficher l\'historique (%1$d)</string>
+    <string name="sync_hide_log">Masquer l\'historique (%1$d)</string>
+    <string name="op_market_create">Nouveau magasin</string>
+    <string name="op_market_update">Modification de magasin</string>
+    <string name="op_note_create">Nouvelle note</string>
+    <string name="op_visit_checkin">Arrivée pointée</string>
+    <string name="op_visit_checkout">Départ pointé</string>
+    <string name="op_visit_cancel">Visite annulée</string>
+    <string name="op_order_create">Nouvelle commande</string>
+    <string name="op_order_update">Modification de commande</string>
+    <string name="op_order_submit">Commande soumise de nouveau</string>
+    <string name="op_order_cancel">Commande annulée</string>
+    <string name="op_payment_create">Paiement</string>
+
+    <!-- partage de position -->
+    <string name="location_title">Position en direct</string>
+    <string name="location_on">Position partagée</string>
+    <string name="location_off">Non partagée</string>
+    <string name="location_explanation">Activé, vos responsables (directeur général et superviseur) voient votre position actuelle, mise à jour environ toutes les 30 secondes. Le partage ne démarre jamais tout seul. Le désactiver ou vous déconnecter supprime votre position du serveur.</string>
+    <string name="location_last_sent">Dernier envoi à %1$s</string>
+    <string name="location_channel">Partage de position</string>
+    <string name="location_channel_description">Affichée pendant que vous partagez votre position avec vos responsables.</string>
+    <string name="location_notification_title">Position partagée</string>
+    <string name="location_notification_text">Vos responsables voient votre position. Touchez Arrêter pour mettre fin au partage.</string>
+    <string name="location_stop">Arrêter</string>
+
+    <!-- paramètres -->
+    <string name="settings_account">Compte</string>
+    <string name="settings_name">Nom</string>
+    <string name="settings_username">Nom d\'utilisateur</string>
+    <string name="settings_role">Rôle</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_not_saved">Modifiée sur ce téléphone uniquement : le serveur n\'a pas pu être joint pour l\'enregistrer dans votre compte.</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_server">Serveur</string>
+
+    <!-- erreurs -->
+    <string name="err_generic">Une erreur est survenue. Veuillez réessayer.</string>
+    <string name="err_network">Impossible de joindre le serveur. Vérifiez la connexion et réessayez.</string>
+    <string name="err_invalid_credentials">Nom d\'utilisateur, téléphone ou mot de passe incorrect.</string>
+    <string name="err_rate_limited">Trop de tentatives. Patientez un instant, puis réessayez.</string>
+    <string name="err_session_expired">Votre session a pris fin. Reconnectez-vous.</string>
+    <string name="err_version_conflict">Quelqu\'un d\'autre a modifié cette commande. Actualisez pour charger la dernière version, vérifiez-la, puis refaites vos modifications.</string>
+    <string name="err_duplicate_warning">Des magasins semblables existent déjà.</string>
+    <string name="err_overpayment">Le montant dépasse le solde restant.</string>
+    <string name="err_order_not_editable">Cette commande ne peut plus être modifiée.</string>
+    <string name="err_order_not_payable">Les paiements ne peuvent être enregistrés qu\'une fois la commande approuvée.</string>
+    <string name="err_invalid_transition">Cette action n\'est pas possible dans l\'état actuel de la commande.</string>
+    <string name="err_visit_already_open">Vous avez déjà une visite en cours. Pointez d\'abord le départ.</string>
+    <string name="err_visit_not_open">Cette visite n\'est plus en cours.</string>
+    <string name="err_not_found">Introuvable. L\'élément a peut-être été supprimé, ou vous n\'y avez pas accès.</string>
+    <string name="err_forbidden">Vous n\'êtes pas autorisé à faire cela.</string>
+    <string name="err_weak_password">Le mot de passe doit contenir 8 à 128 caractères, au moins une lettre et un chiffre, et être différent du nom d\'utilisateur.</string>
+    <string name="err_password_reused">Choisissez un mot de passe différent de l\'actuel.</string>
+    <string name="err_invalid_current_password">Le mot de passe actuel est incorrect.</string>
+    <string name="err_product_inactive">Un produit de la commande n\'est plus en vente.</string>
+    <string name="err_market_archived">Ce magasin est archivé.</string>
+    <string name="err_internal">Une erreur est survenue sur le serveur. Veuillez réessayer.</string>
+    <string name="err_location_session_mismatch">Le partage de position a été relancé sur un autre appareil.</string>
+    <string name="err_location_throttled">Les mises à jour de position sont trop fréquentes.</string>
+    <string name="err_location_permission">L\'autorisation de localisation n\'a pas été accordée.</string>
+    <string name="err_discount_exceeds_subtotal">La remise ne peut pas dépasser le sous-total.</string>
+    <string name="err_invalid_discount">La remise n\'est pas valide.</string>
+    <string name="err_amount_too_large">Le montant est trop élevé.</string>
+    <string name="err_invalid_amount">Saisissez un montant supérieur à zéro, par exemple 1250.50.</string>
+    <string name="err_validation">Des informations manquent ou ne sont pas valides.</string>
+    <string name="err_depends_on_failed">Non envoyée : elle dépend d\'une opération refusée.</string>
+    <string name="err_device_has_unsynced">Un autre compte a encore des opérations non envoyées sur ce téléphone. Connectez-vous avec ce compte et synchronisez d\'abord.</string>
+    <string name="err_legal_outdated">Les documents ont été mis à jour. Lisez les nouvelles versions et acceptez-les de nouveau.</string>
+    <string name="err_insufficient_stock">Stock insuffisant.</string>
+    <string name="err_name_too_short">Au moins 2 caractères.</string>
+</resources>
